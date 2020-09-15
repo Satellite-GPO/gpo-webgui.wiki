@@ -1,4 +1,4 @@
-### Порядок import
+### Import order
 1. React+Redux(React, redux, store and e.t.c); 
 2. Components and SASS files;
 3. Misc.
